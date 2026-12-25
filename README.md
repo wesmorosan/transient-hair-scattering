@@ -1,5 +1,7 @@
 # Transient Dual Scattering
 
+**Author:** [Wes Morosan](https://github.com/WesMorosan) · **Built with:** JavaScript, WebGL 2, Web Workers, Node.js
+
 How does the light of a picosecond pulse build up and fade inside hair? This project extends the dual scattering approximation from steady light to light pulses. It contains closed-form time responses, a Monte Carlo reference to check them, and a real-time WebGL 2 renderer.
 
 ![A light pulse crossing blond hair at three moments](docs/hair-time.webp)
@@ -69,6 +71,7 @@ These numbers are for a flat, deep layer of parallel fibers with light arriving 
 
 ## References
 
-- A. Zinke, C. Yuksel, A. Weber, J. Keyser. [Dual Scattering Approximation for Fast Multiple Scattering in Hair](https://doi.org/10.1145/1360612.1360631). ACM TOG 27(3), 2008. The steady model that this project extends
-- E. d'Eon et al. An Energy-Conserving Hair Reflectance Model. Computer Graphics Forum 30(4), 2011. Melanin absorption values
-- J. Abate, P. P. Valkó. Multi-precision Laplace transform inversion. IJNME 60, 2004
+1. A. Zinke, C. Yuksel, A. Weber, J. Keyser. [*Dual Scattering Approximation for Fast Multiple Scattering in Hair*](https://doi.org/10.1145/1360612.1360631). ACM Transactions on Graphics 27(3), 2008. The steady model that this project extends
+2. E. d'Eon, G. Francois, M. Hill, J. Letteri, J.-M. Aubry. *An Energy-Conserving Hair Reflectance Model*. Computer Graphics Forum 30(4), 2011. Source of the melanin absorption values
+3. J. Abate, P. P. Valkó. *Multi-Precision Laplace Transform Inversion*. International Journal for Numerical Methods in Engineering 60, 2004
+4. A. Jarabo et al. *A Framework for Transient Rendering*. ACM Transactions on Graphics 33(6), 2014

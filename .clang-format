@@ -1,0 +1,13 @@
+Language: JavaScript
+BasedOnStyle: Google
+IndentWidth: 2
+ColumnLimit: 110
+JavaScriptQuotes: Leave
+JavaScriptWrapImports: false
+SortIncludes: Never
+AllowShortFunctionsOnASingleLine: All
+AllowShortIfStatementsOnASingleLine: WithoutElse
+AllowShortLoopsOnASingleLine: true
+AllowShortBlocksOnASingleLine: Never
+BreakBeforeTernaryOperators: true
+InsertTrailingCommas: None

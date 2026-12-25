@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transient dual scattering</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<div class="page-top"><h1>Transient dual scattering</h1><p class="intro">A picosecond light pulse crossing a head of hair, and the time response compared with a random walk.</p></div>
+<figure class="lab wide"><div class="lab-body" id="pulse"></div></figure>
+<figure class="lab wide"><div class="lab-body" id="response"></div></figure>
+</main>
+<script type="module">
+import pulse from './demos/hair-time.js';
+import response from './demos/hair-response.js';
+pulse(document.getElementById('pulse'), { time: '11', wide: 'yes' });
+response(document.getElementById('response'), { wide: 'yes' });
+</script>
+</body>
+</html>

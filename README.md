@@ -1,16 +1,18 @@
 # Transient Dual Scattering
 
-**Author:** [Wes Morosan](https://github.com/WesMorosan) · **Built with:** JavaScript, WebGL 2, Web Workers, Node.js
-
-How does the light of a picosecond pulse build up and fade inside hair? This project extends the dual scattering approximation from steady light to light pulses. It contains closed-form time responses, a Monte Carlo reference to check them, and a real-time WebGL 2 renderer.
-
 ![A light pulse crossing blond hair at three moments](docs/hair-time.webp)
 
-## Run it
+`JavaScript` · `WebGL 2` · `Web Workers` · `Node.js`
 
-The renderer needs a browser with WebGL 2 and any local web server:
+What does hair look like when you hit it with a picosecond light pulse? This extends the dual scattering approximation to time, with closed-form time responses, a Monte Carlo reference to check them against and a real-time WebGL 2 renderer.
+
+## Running
+
+The renderer needs WebGL 2 and any local web server:
 
 ```sh
+git clone https://github.com/wesmorosan/transient-hair-scattering
+cd transient-hair-scattering
 python -m http.server 8000
 ```
 
@@ -26,7 +28,7 @@ node experiment.mjs blond   # one hair color
 
 Results are written to `results/`.
 
-## Idea
+## How it works
 
 Dual scattering answers how bright hair is once the light has settled. The extension adds one assumption: the distance between two fiber crossings is random, with an exponential distribution. Every crossing then costs time as well as energy, and the series has a closed form. Time is measured in units of the average gap between two fibers divided by the speed of light.
 
@@ -63,7 +65,7 @@ These numbers are for a flat, deep layer of parallel fibers with light arriving 
 | `model.test.mjs` | Energy conservation, limits, and agreement of the time formulas with their steady totals |
 | `experiment.mjs` | Reproduces the table above |
 
-## Limitations
+## Known issues
 
 - `delay` is right only within about a factor of three.
 - Curls, crossing strands and grazing light are not part of the measurement.
@@ -75,3 +77,7 @@ These numbers are for a flat, deep layer of parallel fibers with light arriving 
 2. E. d'Eon, G. Francois, M. Hill, J. Letteri, J.-M. Aubry. *An Energy-Conserving Hair Reflectance Model*. Computer Graphics Forum 30(4), 2011. Source of the melanin absorption values
 3. J. Abate, P. P. Valkó. *Multi-Precision Laplace Transform Inversion*. International Journal for Numerical Methods in Engineering 60, 2004
 4. A. Jarabo et al. *A Framework for Transient Rendering*. ACM Transactions on Graphics 33(6), 2014
+
+## License
+
+[MIT](LICENSE)
